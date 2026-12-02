@@ -5294,7 +5294,7 @@
     },
     "2026-12-02": {
       "training": "7pm class",
-      "fluidsMl": 0,
+      "fluidsMl": 750,
       "closed": false,
       "items": [
         {
@@ -5386,6 +5386,33 @@
           "c": 6,
           "f": 11,
           "fibre": 5
+        },
+        {
+          "name": "PRE-CLASS: banana",
+          "kcal": 105,
+          "p": 1,
+          "c": 27,
+          "f": 0,
+          "fibre": 3,
+          "slot": "pre"
+        },
+        {
+          "name": "PRE-CLASS: purée pouch",
+          "kcal": 60,
+          "p": 1,
+          "c": 12,
+          "f": 0,
+          "fibre": 1,
+          "slot": "pre"
+        },
+        {
+          "name": "INTRA-CLASS: Gatorade, 2 scoops in 750ml",
+          "kcal": 130,
+          "p": 0,
+          "c": 30,
+          "f": 0,
+          "fibre": 0,
+          "slot": "intra"
         }
       ]
     }
