@@ -1120,5 +1120,20 @@
       "timeCap": "10:00"
     },
     "notes": "Back squat top triple at 80kg. Deadlifts at 100kg against the 255lb (~115kg) Rx, so scaled."
+  },
+  "2026-12-13": {
+    "className": "Charge CrossFit",
+    "time": "Morning",
+    "week": "week-17-c3",
+    "cycle": "cycle-3",
+    "location": "loc-northcote",
+    "strength": [],
+    "metcon": {
+      "format": "5 rounds: 2:00 on, 2:00 off",
+      "details": "Each round: 15 cal bike buy-in, then 30 crossover single unders + 10 dumbbell step-overs (22.5kg), carrying on from where the last round stopped",
+      "scoreType": "Rounds + reps",
+      "timeCap": ""
+    },
+    "notes": "Scaled: 20kg dumbbell (left knee lacked strength on the step-up) and plain single unders (managed 1 to 2 crossovers). About 3 rounds of 30 + 10 in total (Sergio's estimate)."
   }
 }
