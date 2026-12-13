@@ -1135,5 +1135,26 @@
       "timeCap": ""
     },
     "notes": "Scaled: 20kg dumbbell (left knee lacked strength on the step-up) and plain single unders (managed 1 to 2 crossovers). About 3 rounds of 30 + 10 in total (Sergio's estimate)."
+  },
+  "2026-12-14": {
+    "className": "Charge CrossFit",
+    "time": "5:00am",
+    "week": "week-18-c3",
+    "cycle": "cycle-3",
+    "location": "loc-northcote",
+    "strength": [
+      {
+        "name": "Quality AMRAP 8 min",
+        "scheme": "5/5 dumbbell or plate windmill, 15/15 single leg hops over line, 10-15 seated pike leg lifts",
+        "myWeight": ""
+      }
+    ],
+    "metcon": {
+      "format": "AMRAP, 5 rounds of 1:30 on / 3:00 off",
+      "details": "Each round: 12 thrusters (40/30kg), 12 lateral burpees over the bar, then max toes to bar (or knee raises) in the time left",
+      "scoreType": "Reps",
+      "timeCap": ""
+    },
+    "notes": "Thrusters at 30kg against the 40kg Rx, so scaled. Max-rep part done as leg raises, 3 to 5 each round."
   }
 }
