@@ -1124,8 +1124,8 @@
   "2026-12-13": {
     "className": "Charge CrossFit",
     "time": "Morning",
-    "week": "week-17-c3",
-    "cycle": "cycle-3",
+    "week": "week-2-c4",
+    "cycle": "cycle-4",
     "location": "loc-northcote",
     "strength": [],
     "metcon": {
@@ -1139,7 +1139,7 @@
   "2026-12-14": {
     "className": "Charge CrossFit",
     "time": "5:00am",
-    "week": "week-4-c4",
+    "week": "week-3-c4",
     "cycle": "cycle-4",
     "location": "loc-northcote",
     "strength": [
@@ -1160,7 +1160,7 @@
   "2026-12-16": {
     "className": "Charge CrossFit",
     "time": "5:00am",
-    "week": "week-4-c4",
+    "week": "week-3-c4",
     "cycle": "cycle-4",
     "location": "loc-northcote",
     "strength": [
