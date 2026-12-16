@@ -1156,5 +1156,31 @@
       "timeCap": ""
     },
     "notes": "Thrusters at 30kg against the 40kg Rx, so scaled. Max-rep part done as leg raises, 3 to 5 each round."
+  },
+  "2026-12-16": {
+    "className": "Charge CrossFit",
+    "time": "5:00am",
+    "week": "week-18-c3",
+    "cycle": "cycle-3",
+    "location": "loc-northcote",
+    "strength": [
+      {
+        "name": "Quality AMRAP 8 min",
+        "scheme": "8/8 dumbbell RDL, 8/8 single leg glute bridge, 20/20 sec split squat hold",
+        "myWeight": ""
+      },
+      {
+        "name": "Deadlift (conventional): 8 min build-up, then every 3:00 x 5 rounds of 4",
+        "scheme": "5x4",
+        "myWeight": "90, 100, 105, 110, 110kg"
+      }
+    ],
+    "metcon": {
+      "format": "15 min Quality AMRAP",
+      "details": "4/4 weighted or assisted pistol squats\n10-15 ring hamstring curls\n20 landmine rotations",
+      "scoreType": "Notes",
+      "timeCap": "15:00"
+    },
+    "notes": "Deadlift working sets of 4 at 90, 100, 105, 110 and 110kg."
   }
 }
