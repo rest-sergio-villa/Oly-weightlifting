@@ -1182,5 +1182,26 @@
       "timeCap": "15:00"
     },
     "notes": "Deadlift working sets of 4 at 90, 100, 105, 110 and 110kg. Pistol squats done at bodyweight."
+  },
+  "2026-12-18": {
+    "className": "Charge CrossFit",
+    "time": "5:00am",
+    "week": "week-3-c4",
+    "cycle": "cycle-4",
+    "location": "loc-northcote",
+    "strength": [
+      {
+        "name": "Kipping ring muscle-up: every 2:00 for 5 rounds",
+        "scheme": "A: 10 assisted ring muscle-up transitions; B: 10 transitions (feet on box); C: 5-10 kipping pull-ups + 5-10 ring dips or push-ups; D: max unbroken set",
+        "myWeight": "Option A"
+      }
+    ],
+    "metcon": {
+      "format": "For time (181226, bike version)",
+      "details": "1k bike\n30 KB swings (32/24kg)\n15 strict pull-ups (banded or ring row)\n2k bike\n15 strict pull-ups (banded or ring row)\n30 KB swings\n1k bike",
+      "scoreType": "Time",
+      "timeCap": "18:00"
+    },
+    "notes": "Bike version. KB swings at 22.5kg, strict pull-ups with a band (\"9\"). Finished in 15:00. Muscle-up block: option A (\"A at 5\")."
   }
 }
