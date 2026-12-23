@@ -1203,5 +1203,31 @@
       "timeCap": "18:00"
     },
     "notes": "Bike version. KB swings at 22.5kg, strict pull-ups with a band (\"9\"). Finished in 15:00. Muscle-up block: option A (\"A at 5\")."
+  },
+  "2026-12-21": {
+    "className": "Charge CrossFit",
+    "time": "5:00am",
+    "week": "week-4-c4",
+    "cycle": "cycle-4",
+    "location": "loc-northcote",
+    "strength": [
+      {
+        "name": "Quality AMRAP 8 min",
+        "scheme": "8/8 dumbbell RDL, 8/8 single leg glute bridge, 20/20 sec split squat hold",
+        "myWeight": ""
+      },
+      {
+        "name": "Deadlift (conventional): 8 min build-up, then every 3:00 x 5 rounds of 3",
+        "scheme": "5x3",
+        "myWeight": "100, 110, 115, 115, 115kg"
+      }
+    ],
+    "metcon": {
+      "format": "For time (211226), partner workout",
+      "details": "4 rounds:\n50 KB swings (24/16kg)\n50 box jumps (24/20 inch)\nShare reps as desired",
+      "scoreType": "Time",
+      "timeCap": "15:00"
+    },
+    "notes": "Deadlift sets of 3 at 100, 110, then stayed at 115kg. KB swings at 20kg (scaled), 24 inch box. Finished right on the 15:00 cap."
   }
 }
