@@ -1245,7 +1245,7 @@
       {
         "name": "Rope climb strength: every 2:30 x 6 rounds",
         "scheme": "2 rope climbs, or 2 GTO + 4 rope knee raises, then 30-60 sec active hang",
-        "myWeight": "One full climb"
+        "myWeight": "One full climb each round"
       }
     ],
     "metcon": {
@@ -1254,6 +1254,6 @@
       "scoreType": "Reps",
       "timeCap": ""
     },
-    "notes": "Rope: one full climb. Bike at an average of 72 rpm, 8 burpees, 3 to 5 knee raises (instead of toes to bar)."
+    "notes": "Rope: one full climb each round. Bike at an average of 72 rpm, 8 burpees, 3 to 5 knee raises (instead of toes to bar)."
   }
 }
