@@ -1229,5 +1229,31 @@
       "timeCap": "15:00"
     },
     "notes": "Deadlift sets of 3 at 100, 110, then stayed at 115kg. KB swings at 20kg (scaled), 24 inch box. Finished right on the 15:00 cap."
+  },
+  "2026-12-22": {
+    "className": "Charge CrossFit",
+    "time": "5:00am",
+    "week": "week-4-c4",
+    "cycle": "cycle-4",
+    "location": "loc-northcote",
+    "strength": [
+      {
+        "name": "Quality AMRAP 6 min",
+        "scheme": "8/8/8 lying Y-T-I, 10 slow scap pull-ups, 16 plate deadbug",
+        "myWeight": ""
+      },
+      {
+        "name": "Rope climb strength: every 2:30 x 6 rounds",
+        "scheme": "2 rope climbs, or 2 GTO + 4 rope knee raises, then 30-60 sec active hang",
+        "myWeight": "One full climb"
+      }
+    ],
+    "metcon": {
+      "format": "AMRAP reps (221226): 4 rounds of 40 sec on / 20 sec off",
+      "details": "A: max cal bike\nB: max burpees\nC: max toes to bar, alt toes to bar or knee raises",
+      "scoreType": "Reps",
+      "timeCap": ""
+    },
+    "notes": "Rope: one full climb. Bike at an average of 72 rpm, 8 burpees, 3 to 5 knee raises (instead of toes to bar)."
   }
 }
