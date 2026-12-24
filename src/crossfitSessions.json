@@ -1255,5 +1255,20 @@
       "timeCap": ""
     },
     "notes": "Rope: one full climb each round. Bike at an average of 72 rpm, 8 burpees, 3 to 5 knee raises (instead of toes to bar)."
+  },
+  "2026-12-24": {
+    "className": "CrossFit Canberra (drop-in)",
+    "time": "6:00am",
+    "week": "week-4-c4",
+    "cycle": "cycle-4",
+    "location": "loc-canberra",
+    "strength": [],
+    "metcon": {
+      "format": "5 rounds for time, with a partner (Christmas Pud)",
+      "details": "800m run (shared as 2x200m relay style)\n16 burpee box jumps (24/20 inch)\n24 toes to bar or 10 ring muscle-ups\n24 KB swings (32/24kg)\nShare work as required",
+      "scoreType": "Time",
+      "timeCap": ""
+    },
+    "notes": "Christmas Eve goals day. Work split 50/50 with partner. KB swings at 32kg, knees to chest in place of toes to bar. Finished in about 30 minutes."
   }
 }
