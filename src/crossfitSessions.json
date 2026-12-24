@@ -1270,5 +1270,26 @@
       "timeCap": ""
     },
     "notes": "Christmas Eve goals day. Work split 50/50 with partner. KB swings at 32kg, knees to chest in place of toes to bar. Finished in about 30 minutes."
+  },
+  "2026-12-23": {
+    "className": "Charge CrossFit",
+    "time": "5:00am",
+    "week": "week-4-c4",
+    "cycle": "cycle-4",
+    "location": "loc-northcote",
+    "strength": [
+      {
+        "name": "Squat snatch 1RM: 8 min build-up, then every 2:00 x 8 rounds of 1",
+        "scheme": "1RM",
+        "myWeight": "37kg"
+      }
+    ],
+    "metcon": {
+      "format": "AMRAP 12 min (231226), rest 30 sec between rounds",
+      "details": "5 unbroken barbell power snatches, or 10 (5L/5R) unbroken dumbbell snatches (heavy, touch and go)\n50 double unders",
+      "scoreType": "Rounds + reps",
+      "timeCap": "12:00"
+    },
+    "notes": "Top squat snatch single at 37kg, felt really good."
   }
 }
