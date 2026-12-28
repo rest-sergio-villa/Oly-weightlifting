@@ -1291,5 +1291,31 @@
       "timeCap": "12:00"
     },
     "notes": "Top squat snatch single at 37kg, felt really good. AMRAP: barbell power snatches at 30kg; double unders scaled to sets of 9 singles + 1 double under to make 50. About 5 rounds (his estimate)."
+  },
+  "2026-12-28": {
+    "className": "168 Bondi (drop-in)",
+    "time": "6:00am",
+    "week": "week-5-c4",
+    "cycle": "cycle-4",
+    "location": "loc-bondi",
+    "strength": [
+      {
+        "name": "Front squat",
+        "scheme": "5, 4, 3",
+        "myWeight": "60, 70, 75kg"
+      },
+      {
+        "name": "Barbell Bulgarian split squat",
+        "scheme": "2 x 8 each side",
+        "myWeight": "Empty bar"
+      }
+    ],
+    "metcon": {
+      "format": "2 rounds for time, 20 min cap",
+      "details": "500m row\n50 wall balls\n30 burpee box jumps (24 inch)",
+      "scoreType": "Time",
+      "timeCap": "20:00"
+    },
+    "notes": "Front squats 60x5, 70x4, 75x3. Bulgarian split squats with the empty bar. Wall balls at 9kg to the lower target height. Finished in 19:50, under the 20 min cap."
   }
 }
